@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600381513792",
+    "project_id": "skincheck-dd6ef",
+    "storage_bucket": "skincheck-dd6ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600381513792:android:b926526ffc34d31fa6bfa5",
+        "android_client_info": {
+          "package_name": "com.example.skincheck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTG2S_7b-8kU49MxeyINELo-WeRkjcTBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
